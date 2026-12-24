@@ -65,6 +65,7 @@ function loginUserMessage(username = "sam") {
 // console.log(loginUserMessage())/* out-put: Please enter a username, undefined just logged in */
 
 
+/*----------------------------------------- Lacture-20 ---------------------------------------*/
 
 
 // function calculateCartPrice(...num1){ /* (...) it is a rest opretur, it is a (rest/sprite) opretur, where are is rest or sprite  opretur, is depend on it's use    */
@@ -73,7 +74,7 @@ function loginUserMessage(username = "sam") {
 // console.log(calculateCartPrice(200, 400, 500, 2000, 4000, 5000));
 
 
-function calculateCartPrice(val1, val2, ...num1){ /*  */
+function calculateCartPrice(val1, val2, ...num1){ 
     return num1
 }
 // console.log(calculateCartPrice(200, 400, 500, 2000, 4000, 5000));/* out-put: [ 500, 2000, 4000, 5000 ]; "(200, 400) this value are goan in (val1, val2)" */
