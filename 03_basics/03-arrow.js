@@ -54,9 +54,22 @@ const user = {
 // chai()
 
 
-const addTwo = (num1, num2) => {
-    return num1 + num2
-}
+// const addTwo = (num1, num2) => {
+//     return num1 + num2
+// }
+
+
+// const addTwo = (num1, num2) =>  num1 + num2 /* it is a "impilesite" funtion, work is same */
+
+// const addTwo = (num1, num2) =>  ( num1 + num2 ) /* this method use in meanly "react" */
+
+const addTwo = (num1, num2) => ({ username: "hitesh" })/* you want print object, then you use carly brases */
+
 
 console.log(addTwo(3, 4));
+
+// const myArray = [1, 2, 3, 4]
+// myArray.forEach()/* "()" in this we enter "classic function's","arrow function's" */
+/* This time we not discous it , we study this in loop */
+
 
