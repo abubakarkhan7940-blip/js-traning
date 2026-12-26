@@ -2,14 +2,14 @@
 /*---------------------------------------- Lacture-9 --------------------------------------*/
 
 
-/* JS have types of data (data-types) "Primitive" and (Non Primitive) */
+/* JS have types of data (data-types) "Primitive" and Non-Primitive */
 
 /* Primitive
         7 Types: String, Number, Boolearn, Null, Undefined, Symbol, BigTnt; */
 
 
 /* Reference (Non Primitive)
-        3 types: Arry, Object, Function; */
+        3 types: Array, Object, Function; */
 /* all's data types is "function" expect Function => ObjectFunction */
 
 
@@ -23,11 +23,11 @@ let userEmail;
 const id = Symbol('123')
 const anotherId = Symbol('123')
 
-// console.log(id === anotherId);
+console.log(id === anotherId);
 
 const bigNumber = 1234567891472583691593576n
 
-// console.log(typeof outsideTem);
+console.log(typeof outsideTem);
 
 
 const hero = ["Nasir Khan", "Ayyub Khan", "Mannan Khan", "Ajju Khan", "Saleem Khan", "Jameel Khan"];
@@ -36,10 +36,10 @@ let myObj = {
         age: 22,
 }
 const myFunction = function() {
-        // console.log("Hello World");
+        console.log("Hello World");
 }
  
-// console.log(typeof myFunction);
+console.log(typeof myFunction);
 
 // ************************************************************************************************
 
